@@ -197,11 +197,12 @@ class ScoutDoorWindowSensor(binary_sensor.BinarySensorEntity):
     @property
     def device_info(self):
         """Return device registry information for this entity."""
+        fw = self._device["reported"].get("fw_version")
         return {
             "identifiers": {(DOMAIN, self._device["id"])},
             "manufacturer": self._device["reported"].get("manufacturer"),
             "name": self.name,
-            "sw_version": self._device["reported"].get("fw_version"),
+            "sw_version": str(fw) if fw is not None else None,
             "model": self._device["reported"].get("model"),
         }
 
