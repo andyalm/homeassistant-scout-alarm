@@ -9,5 +9,5 @@
   "iot_class": "cloud_push",
   "issue_tracker": "https://github.com/andyalm/homeassistant-scout-alarm/issues",
   "requirements": ["pysher==1.0.7","websocket-client"],
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
